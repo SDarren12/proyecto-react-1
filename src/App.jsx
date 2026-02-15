@@ -2,8 +2,7 @@ function App() {
   return (
     <div>
       <h1>Hola!</h1>
-      <p>Prueba del proyecto 1!
-      </p>
+      <p>Este es mi primer componente.</p>
     </div>
   )
 }
